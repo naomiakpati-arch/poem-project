@@ -98,7 +98,26 @@
         radial-gradient(ellipse at 25% 35%, rgba(255, 245, 190, 0.9), transparent 20%),
         radial-gradient(ellipse at 70% 65%, rgba(160, 210, 255, 0.8), transparent 24%);
     animation: dream-glow 4s ease-in-out infinite alternate;
+
 }
+
+
+
+
+
+.sky-background .grid.container > div:not(.grid.container) {
+    position: relative;
+    animation: starry-word-float 3s ease-in-out infinite alternate;
+}
+
+.sky-background .grid.container > div:nth-child(even):not(.grid.container) {
+   animation-delay: -1.5s;
+}
+   
+@keyframes starry-word-float {
+   from { top: 0;}
+   to { top: -6px;}
+}   
 
 @keyframes dream-glow {
     from { transform: scale(1); }
@@ -106,7 +125,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .dream-background::before {
+    .dream-background::before,
+    .sky-background .grid.container > div:not(.grid.container) {
         animation: none;
     }
 }
