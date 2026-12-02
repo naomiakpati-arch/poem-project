@@ -69,7 +69,22 @@
     border-radius: 6px;
     text-decoration: none;
 
-}    
+} 
+.moon-link {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.7rem 1rem;
+    color: white;
+    background: #68458f;
+    border: 1px solid #b99bda;
+    border-radius: 12px;
+    text-decoration: none;
+} 
+
+.moon-link:hover {
+    background: #805cab;
+}
+  
 .journey-background {
     min-height: 100vh;
     box-sizing: border-box;
@@ -132,6 +147,12 @@
 }
 
 
+
+
+
+
+
+ 
 
 
 
