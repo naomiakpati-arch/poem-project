@@ -1,0 +1,118 @@
+.last {
+    padding-bottom: 2rem;
+    border-bottom: 2px solid transparent;
+    border-image:   linear-gradient(to right,rgb(205, 133, 63, 0.5), rgba(138,90,54,0.2) 30%, transparent 65%) 1;
+}
+.grid.container {
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin: 2rem 4rem 0;
+
+}
+.sky-background {
+    background-image: url('milky-way.jpg');
+    background-color: #0b191e;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    transition-property: transform;
+    min-height: 100vh;
+    transition-duration: 3s;
+    color: #ffffff;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+.underlined {
+    text-decoration:underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.15rem;
+}
+.moon-background {
+    min-height: 100vh;
+    margin: 0;
+    color:#ffffff;
+    background-image: url("dream-sky.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    animation: moon-drift 25s ease-in infinite alternate;
+   
+}
+@keyframes moon-drift {
+    from { background-position: 45% center;}
+    to   { background-position: 55% center;}
+}
+.universe-canvas {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.moon-poem {
+    position: relative;
+    z-index: 1;
+    max-width: 42rem;
+    margin: auto;
+    padding: 4rem 1.5rem;
+    line-height: 1.9;
+}
+
+.journey-link {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.7rem 1rem;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+    text-decoration: none;
+
+}    
+.journey-background {
+    min-height: 100vh;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 2rem;
+    color: white;
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("journey.jpg") center / cover no-repeat;
+}
+.dream-background {
+    min-height: 100vh;
+    margin: 0;
+    color: white;
+    background: linear-gradient(rgba(20, 10, 35, 0.2), rgba(20, 10, 35, 0.2)), url("pexels-steve-10109585.jpg") center / cover no-repeat;
+
+}
+.dream-background::before {
+    content: "";
+    position: fixed;
+    inset: -20%;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.9;
+    filter: blur(18px);
+    mix-blend-mode: screen;
+    background:
+        radial-gradient(ellipse at 25% 35%, rgba(255, 245, 190, 0.9), transparent 20%),
+        radial-gradient(ellipse at 70% 65%, rgba(160, 210, 255, 0.8), transparent 24%);
+    animation: dream-glow 4s ease-in-out infinite alternate;
+}
+
+@keyframes dream-glow {
+    from { transform: scale(1); }
+    to { transform: translate(35%, -20%) scale(1.1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dream-background::before {
+        animation: none;
+    }
+}
+
+
+
+
+
+
